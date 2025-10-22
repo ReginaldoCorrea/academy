@@ -14,11 +14,16 @@
             <p>✅ Aprender mais sobre academia, treinamento e técnica.</p>
         </div>
     </div>
-    <div>
-        <h3>O Plano de Treinamento</h3>
-        <p>Este plano de treino segue uma estrutura conhecida como <strong>Bro Split</strong>.</p>
-        <h5><i>Empurrar &rarr; Puxar &rarr; Pernas &rarr; Repetir</i></h5>
-    </div>
+<div>
+<h3>O Plano de Treinamento</h3>
+<p>Este plano de treino segue uma estrutura conhecida como <strong>Bro Split</strong>, que divide os treinos em dias específicos para:</p>
+<h5><i>
+Empurrar (peito, tríceps, ombros) →
+Puxar (costas, bíceps) →
+Pernas (quadríceps, isquiotibiais, glúteos) →
+Repetir
+</i></h5>
+</div>
     <div class="card challenge">
         <h3>🔥 Seu Desafio</h3>
         <p>Complete todos os treinos e acompanhe seu progresso ao longo do caminho!</p>

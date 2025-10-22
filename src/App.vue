@@ -79,7 +79,7 @@
       // only enter the if block if we find some data saved to the key workouts in localstroage database
       const savedData = JSON.parse(localStorage.getItem('workouts'))
       data.value = savedData
-      selectedDisplay.value = 2 // if they have data, then we dont want them landing on the welcome screen every time they enter the app
+      selectedDisplay.value = 1 // if they have data, then we dont want them landing on the welcome screen every time they enter the app
     }
   })
 

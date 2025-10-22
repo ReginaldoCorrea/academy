@@ -3,7 +3,9 @@
 
 <template>
  <header>
-    <h1 class="text-gradient">Fit</h1>
+  <a href="" target="_blank">
+    <h1 class="text-gradient">Japa Fit</h1>
+    </a>
  </header>
  <main>
     <slot/>
